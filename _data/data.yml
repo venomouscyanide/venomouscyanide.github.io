@@ -8,20 +8,20 @@ sidebar:
 
     # Profile information
     name: Paul Louis
-    tagline: Graduate Research Assistant
+    tagline: Software Engineer at Siemens EDA
     avatar:   #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
-    email: paul.louis@ontariotechu.net
+    email: iampaullouis@gmail.com
     phone:
     timezone:
     website: 
-    linkedin: paullouisuoit
+    linkedin: paullouis96
     github: venomouscyanide
     pdf: 
     gitlab:
     bitbucket:
-    twitter: exploring_gnns
+    twitter:
     stack-overflow: # Number/Username, e.g. 123456/alandoe
     codewars:
     goodreads: # Number-Username, e.g. 123456-alandoe
@@ -46,8 +46,7 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      Soon to be Computer Science Master's graduate from University of Ontario Institute of Technology with expertise in graph neural networks, deep learning and software development with three plus years of software development experience. Previously worked in a fast-paced market research startup as a software developer with a key role in software design and development, developer talent recruitment and leading a team of developers. An adaptable and self-motivated individual striving to achieve the goal of designing, maintaining and implementing scalable software solutions.
-      Currently open to SDE, SWE or MLE roles starting June 2023!
+      Developer on Solido Characterization Suite, a suite of tools used for library characterization, generation and analysis written primarily in Python, powered by Machine Learning.
 
 education:
     - degree: MSc. in Computer Science
@@ -57,33 +56,25 @@ education:
       university: Govt Model Engineering College (CUSAT)
       time: 2014 - 2018
 
-teaching_experiences:
-  - role: Teaching Assistant for multiple courses
-    time: Sept 2021 - Apr 2023
-    company: Ontario Tech University
-    details: |
-          - Worked as a Teaching Assistant for the following courses: Introduction to Networking I (Fall 2021, 2022), Advanced Communication Networks (Winter 2022), Social Info and Tech. Networks (Winter 2022).
-          - Worked with Ontario Tech Professors leading programming labs on social networks, Cisco Labs, grading weekly lab records, multiple assignments and final project reports.
-          - Conducted tutorials on Python3 programming and graph analysis software such as Gephi, networkx, BeautifulSoup and NetLogo.
-          - Conducted theoretical sessions on introduction to topics in probability and core concepts in social network analysis.
-          - Helped students with doubts in programming with Python3, the final project and other general queries related to course material in a timely manner.
-          - Met with students one-on-one outside scheduled class hours to help them understand the course materials in-depth.
-
-
-
-research_experiences:
-    - role: Graduate Research Assistant
-      time: Sept 2021 - ongoing
-      company: Security AI Networks Lab (SAIN Lab), Ontario Tech University
-      details: |
-          - Responsible for writing deep insightful literature reviews on research papers in the areas of graph neural networks, link prediction in graphs and subgraph representation learning (SGRL).
-          - Collaborated with graduate-level peers to create a state-of-the-art model for scalable subgraph representation learning.
-          - Organize, lead and participate weekly in an artificial intelligence reading group covering topics in artificial intelligence, deep learning and graph neural networks.
-          - Guide undergraduate students on maintenance and setting up of two Linux GPU servers belonging to the lab.
-          - Created a scalable SGRL model for link prediction on graphs, ScaLed, which was accepted into the 31st ACM International Conference on Information and Knowledge Management (29.03% acceptance rate). Also received a travel grant from the highly competitive Graduate Student Conference Travel Award at Ontario Tech and the CIKM 22' National Science Foundation.
-          - Currently researching on an even more scalable SGRL model for link prediction on graph data.
-
 experiences:
+    - role: Software Engineer
+      time: Sept. 2023 - Present
+      company: Siemens EDA
+      details: |
+        - Core member of the team responsible for migration of a decade-old Python 2 codebase to Python 3. Built an automatic Py2 to Py3 translation layer for customer scripts on a custom build of 2to3, updated 1000s of unit and system tests, reworked build pipelines for the devkit change and helped port code to be cross-compatible.
+        - Built the packaging framework (Python application code, CI/CD pipelines, build scripts) to ship both Python 2 and Python 3 builds of one of the projects in the suite to help with the transition from Python 2 to 3.
+        - Integrated leading foundry's custom cluster commands into Solido-Char, implement memory tracking system for cluster nodes, speed up apps by splitting jobs (2× speed up in runtime, 90% decrease in peak memory).
+        - Designed and delivered custom orchestration script for a major semiconductor foundry under a services agreement, automating the characterization, generation, margining, comparison and validation of Liberty file data. It replaced a hard-to-debug manual flow followed by the customer, which included a manual step in PowerBI.
+        - Productized an MVP orchestration app ("factory" app) that manages comparison, validation, and generation of multiple Liberty file datasets in an end-to-end fashion, with added control over the compute budget, state management and enhanced debugging support. Cut debugging of multi-dataset runs from weeks to days.
+        - Led the refactor of legacy licensing software, fixing long-standing bugs, simplifying the introduction of new license features and logic, shortening onboarding learning curve for new developers.
+        - Implemented EU Cyber Resilience Act and FIPS compliance changes across multiple projects in the suite.
+        - Recipient of 8 STAR performance awards for key product contributions and teamwork with QAs and devs.
+        - Now leading development, QA and CI/CD changes for Linux ARM architecture support for projects in the suite.
+        - Write customer-facing APIs to help users in accessing and modifying library file data, helping streamline user's verification and analysis pipelines.
+        - Work on implementing new features, bug fixes and write detailed tickets in Jira to help further polish the product.
+        - Write unit tests to increase the code coverage of new and existing code modules to verify business logic.
+        - Optimized Python code coverage module, helping speed up the build pipelines by up to 50%.
+        
     - role: Software Developer
       time: Dec 2018 - Jul 2021
       company: Clootrack Software Labs Private Limited
@@ -125,15 +116,46 @@ experiences:
         - Developed an all-purpose forum as a web application and as an android application.
         - Implemented a program using proprietary software to create an IVR system.
 
+research_experiences:
+    - role: Graduate Research Assistant
+      time: Sept 2021 - Aug 2023
+      company: Security AI Networks Lab (SAIN Lab), Ontario Tech University
+      details: |
+          - Responsible for writing deep insightful literature reviews on research papers in the areas of graph neural networks, link prediction in graphs and subgraph representation learning (SGRL).
+          - Collaborated with graduate-level peers to create a state-of-the-art model for scalable subgraph representation learning.
+          - Organize, lead and participate weekly in an artificial intelligence reading group covering topics in artificial intelligence, deep learning and graph neural networks.
+          - Guide undergraduate students on maintenance and setting up of two Linux GPU servers belonging to the lab.
+          - Created a scalable SGRL model for link prediction on graphs, ScaLed, which was accepted into the 31st ACM International Conference on Information and Knowledge Management (29.03% acceptance rate). Also received a travel grant from the highly competitive Graduate Student Conference Travel Award at Ontario Tech and the CIKM 22' National Science Foundation.
+          
+teaching_experiences:
+  - role: Teaching Assistant for multiple courses
+    time: Sept 2021 - Jul 2023
+    company: Ontario Tech University
+    details: |
+          - Worked as a Teaching Assistant for the following courses: Introduction to Networking I (Fall 2021, 2022), Advanced Communication Networks (Winter 2022), Social Info and Tech. Networks (Winter 2022).
+          - Worked with Ontario Tech Professors leading programming labs on social networks, Cisco Labs, grading weekly lab records, multiple assignments and final project reports.
+          - Conducted tutorials on Python3 programming and graph analysis software such as Gephi, networkx, BeautifulSoup and NetLogo.
+          - Conducted theoretical sessions on introduction to topics in probability and core concepts in social network analysis.
+          - Helped students with doubts in programming with Python3, the final project and other general queries related to course material in a timely manner.
+          - Met with students one-on-one outside scheduled class hours to help them understand the course materials in-depth.
+
 projects:
     title: Projects
     intro: >
       A list of personal and professional projects I have been involved in 
 
     assignments:
+      - title: Simplifying Subgraph Representation Learning for Scalable Link Prediction (S3GRL)
+        link: "https://github.com/venomouscyanide/S3GRL"
+        tagline: A framework that simplifies and scales subgraph-based link prediction by sampling subgraphs and precomputing diffusion operators, built on PyTorch Geometric. A separate implementation targets the Open Graph Benchmark (OGB) datasets.
+
       - title: Sampling Enclosing Subgraphs for Link Prediction (ScaLed)
         link: "https://github.com/venomouscyanide/ScaLed"
         tagline: A scalable subgraph representation learning framework that takes multiple random walks from target pair of nodes for link prediction in graphs.
+
+      - title: Stochastic Subgraph Neighborhood Pooling (SSNP)
+        link: "https://github.com/venomouscyanide/SSNP"
+        tagline: A subgraph classification model that pools stochastically sampled neighborhoods, with faster training than prior state-of-the-art methods.
 
       - title: A Reconstruction Based Comparison of Graph Neural Network Embedding Models
         link: "https://github.com/venomouscyanide/Graph-Representation-Learning"
@@ -163,10 +185,20 @@ projects:
 publications:
     title: Publications
     intro: |
-      I am currently undertaking research on scalable graph neural network link prediction models with Dr. Amirali Salehi-Abari.
+      Worked on scalable graph neural network link prediction and subgraph classification models with Dr. Amirali Salehi-Abari.
     papers:
+      - title: Stochastic Subgraph Neighborhood Pooling for Subgraph Classification
+        link: "https://dl.acm.org/doi/10.1145/3583780.3615227"
+        authors: Shweta Ann Jacob, Paul Louis, Amirali Salehi-Abari
+        conference: In Proceedings of the 32nd ACM International Conference on Information & Knowledge Management (CIKM’23)
+
+      - title: Simplifying Subgraph Representation Learning for Scalable Link Prediction
+        link: "https://arxiv.org/abs/2301.12562"
+        authors: Paul Louis, Shweta Ann Jacob, Amirali Salehi-Abari
+        conference: Preprint under review. arXiv:2301.12562
+
       - title: Sampling Enclosing Subgraphs for Link Prediction
-        link: "https://www.sain.ca/publication/abariPDFS/CIKM22.pdf"
+        link: "https://dl.acm.org/doi/10.1145/3511808.3557688"
         authors: Paul Louis, Shweta Ann Jacob, Amirali Salehi-Abari
         conference: In Proceedings of the 31st ACM International Conference on Information & Knowledge Management (CIKM’22)
 
@@ -177,18 +209,41 @@ skills:
       - name: Python3
         level: 90%
 
-      - name: PyTorch & PyTorch Geometric
-        level: 75%
-
-      - name: NumPy, pandas
-        level: 40%
+      - name: C
+        level: 50%
 
       - name: Django & Django REST Framework
         level: 90%
 
-      - name: Javascript & jQuery
-        level: 60%
+      - name: PyTorch & PyTorch Geometric
+        level: 75%
+
+      - name: NumPy, pandas, scikit-learn, SciPy
+        level: 50%
+
+      - name: SQL (MySQL) & NoSQL (MongoDB, DocumentDB)
+        level: 70%
+
+      - name: Git
+        level: 85%
+
+      - name: Docker
+        level: 70%
+
+      - name: CI/CD
+        level: 70%
+
+      - name: Google Cloud Platform & Amazon Web Services
+        level: 65%
+
+      - name: Selenium
+        level: 50%
+
+      - name: JavaScript
+        level: 50%
 
       - name: HTML5 & CSS
         level: 50%
 
+      - name: Groovy
+        level: 70%
